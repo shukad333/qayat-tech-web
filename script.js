@@ -36,7 +36,7 @@ document.getElementById('contactForm').addEventListener('submit', e => {
     ? `الاسم: ${d.name}\nالشركة: ${d.company}\nالبريد الإلكتروني: ${d.email}\nالهاتف: ${d.phone}\nمهتم بـ: ${d.interest}\n\n${d.message}`
     : `Name: ${d.name}\nCompany: ${d.company}\nEmail: ${d.email}\nPhone: ${d.phone}\nInterested in: ${d.interest}\n\n${d.message}`;
   const subject = (isArabic ? 'استفسار من الموقع - ' : 'Website enquiry - ') + d.interest;
-  window.location.href = `mailto:info@qayat.qa?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:info@niksh.qa?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   document.getElementById('formNote').textContent = isArabic
     ? 'شكراً لك! سيتم فتح برنامج البريد الإلكتروني لإرسال رسالتك.'
     : 'Thank you! Your email client should open now to send the message.';
